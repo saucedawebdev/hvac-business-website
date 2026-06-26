@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="CoolAir Heating &amp; Cooling">
+  <defs>
+    <linearGradient id="snowflake" x1="14" y1="4" x2="14" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="14" cy="22" r="12" fill="#eff6ff" stroke="url(#snowflake)" stroke-width="1.5"/>
+  <path d="M14 12v20M8 16l12 12M20 16L8 28M8 22h12M10.5 14.5l7 15M17.5 14.5l-7 15" stroke="url(#snowflake)" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="36" y="22" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">CoolAir</text>
+  <text x="36" y="38" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.1em">HEATING &amp; COOLING</text>
+</svg>
